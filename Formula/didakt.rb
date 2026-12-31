@@ -3,8 +3,8 @@ class Didakt < Formula
   homepage "https://github.com/hexaquarks/didakt"
   url "https://github.com/DineCC/didakt.git",
       branch:   "feat/pdf-dark-mode",
-      revision: "51628e37d6a9319353cbb5d3be74f97494d15f23"
-  version "0.5.0-darkmode2"
+      revision: "da7c50757f79b34da169ea158d8fb24f73214e8f"
+  version "0.5.0-darkmode3"
   license "MIT"
   head "https://github.com/DineCC/didakt.git", branch: "feat/pdf-dark-mode"
 
