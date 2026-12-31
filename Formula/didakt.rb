@@ -3,8 +3,8 @@ class Didakt < Formula
   homepage "https://github.com/hexaquarks/didakt"
   url "https://github.com/DineCC/didakt.git",
       branch:   "dinecc",
-      revision: "98bf408d6268ce5bf4d459014078b5988b5e7e2f"
-  version "0.5.0-dinecc5"
+      revision: "1fb6f4d7570ed51c11332f996b00ee28f7e85f02"
+  version "0.5.0-dinecc6"
   license "MIT"
   head "https://github.com/DineCC/didakt.git", branch: "dinecc"
 
